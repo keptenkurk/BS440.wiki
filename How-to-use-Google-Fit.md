@@ -7,7 +7,7 @@ To do so you can follow these steps:
 3. Run the python program auth_google.py on de device of your choice which supports python and has a browser (i used my Windows PC fot this). You might need to install the oauth2client first with "pip install --upgrade oauth2client". 
 Run auth_google.py with these parameters:
 python auth_google.py [GOOGLE CLIENT ID] [GOOGLE CLIENT SECRET] https://www.googleapis.com/auth/fitness.body.write 
-replace [GOOGLE CLIENT ID] with your ID and [GOOGLE CLIENT SECRET] with your secret.
+Replace [GOOGLE CLIENT ID] with your ID and [GOOGLE CLIENT SECRET] with your secret.
 This should start your browser asking you to permit writing to Google Fit. Click yes.
 The browser then shows some kind of succes message (forgot the exact phrase) and stores a file goole.json in your current directory.
 4. Copy and rename this file to the BS440 directory on the Pi and refer to this file in BS440.ini in the user section for the user this account belongs to. 
