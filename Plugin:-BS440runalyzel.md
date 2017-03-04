@@ -6,7 +6,7 @@ BS440runalyzel stores the scale data into a local hosted Runalyze database. Runa
 This plugin assumes a MySQL database and server running
 On a RPi Install MySQLdb and the MySQL server with
 `sudo apt-get install mysql-server python-mysqldb`
-Runalyze will create a database named "runalyze". The table we are updating here looks like this:
+Installing Runalyze on a local machine from https://github.com/Runalyze/Runalyze/releases/ will create a database named "runalyze". The table we are updating here looks like this:
 ```
 CREATE TABLE IF NOT EXISTS `runalyze_user` (
 `id` int(10) unsigned NOT NULL,
