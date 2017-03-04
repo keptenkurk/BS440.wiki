@@ -29,7 +29,7 @@ ALTER TABLE `runalyze_user`
 MODIFY `id` int(10) unsigned NOT NULL AUTO_INCREMENT;
 ```
 Installation of Runalyze_local will create the database/table according to the SQL statements above.
-# .ini file
+# BS440runalyzel.ini file
 Assign the proper ID to each user and sql server properties: host, user, password and databasename.  
 
 # Output
