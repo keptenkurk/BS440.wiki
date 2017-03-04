@@ -33,7 +33,7 @@ Installation of Runalyze_local will create the database/table according to the S
 Assign the proper ID to each user and sql server properties: host, user, password and databasename.  
 
 # Output
-Most recent weighing result is inserted in the runalyze_user table:
+Weighing results are inserted into the runalyze_user table but only if the do not already exist (i.e. the time value is unique):
 ```
 mysql> select * from runalyze_user;
 +----+------------+--------+------------+-----------+------+-------+---------+----------------+-------+-----------+
