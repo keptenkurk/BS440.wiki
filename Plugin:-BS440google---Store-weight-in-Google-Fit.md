@@ -14,7 +14,7 @@ googleauthfile: /home/pi/BS440/plugins/google_joe.json
 
 The Google auth file is expected to reside in the BS440 folder. If you prefer it to be elsewhere provide the full path in the ini file.
 
-The log - when succesfully - comments which look like this: (values are faked)<br>
+The log - when succesfully - will look like this: (values are faked)<br>
 ```
 Wed, 23 Oct 2019 21:58:03 INFO     execute Starting plugin: BS440google
 Wed, 23 Oct 2019 21:58:03 INFO     execute ini read from: /home/pi/BS440/plugins/BS440google.ini
