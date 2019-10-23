@@ -11,6 +11,7 @@ googleauthfile: /home/pi/BS440/plugins/google_jane.json
 username: Joe
 googleauthfile: /home/pi/BS440/plugins/google_joe.json
 ```
+See [here](https://github.com/keptenkurk/BS440/wiki/Plugin:-BS440google----Granting-BS440-access-to-write-your-Google-Fit-data) how to grant BS440 access to your Google Fit personal data.
 
 The Google auth file is expected to reside in the BS440 folder. If you prefer it to be elsewhere provide the full path in the ini file.
 
