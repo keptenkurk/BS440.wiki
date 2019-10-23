@@ -43,3 +43,5 @@ Wed, 23 Oct 2019 21:58:05 INFO     execute Finished plugin: BS440google
 ```
 The warning should do no harm as from https://github.com/googleapis/google-api-python-client/issues/299. Tried the cache_discovery=False without success.
 
+It sometimes takes a while for the new weight to show in the Google Fit app, not sure how to force the app to read the updated data.
+
