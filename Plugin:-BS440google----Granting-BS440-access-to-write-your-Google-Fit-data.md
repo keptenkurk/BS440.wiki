@@ -9,6 +9,6 @@ Run auth_google.py with these parameters (all in one line, url included):<br>
 python auth_google.py [GOOGLE CLIENT ID] [GOOGLE CLIENT SECRET] https://www.googleapis.com/auth/fitness.body.write<br> 
 Replace [GOOGLE CLIENT ID] with your ID and [GOOGLE CLIENT SECRET] with your secret.<br>
 This should start your browser asking you to permit writing to Google Fit. Click yes.<br>
-The browser then shows some kind of succes message (forgot the exact phrase) and stores a file goole.json in your current directory.<br><br>
+The browser then shows "The authentication flow has completed." and stores a file goole.json in your current directory.<br><br>
 4. Copy and rename this file to the BS440 directory on the Pi and refer to this file in BS440google.ini in the user section for the user this account belongs to.<br><br> 
 5. You're done!<br>
