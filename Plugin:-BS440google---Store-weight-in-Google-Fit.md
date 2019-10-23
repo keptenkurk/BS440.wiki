@@ -15,6 +15,16 @@ See [here](https://github.com/keptenkurk/BS440/wiki/Plugin:-BS440google----Grant
 
 The Google auth file is expected to reside in the BS440 folder. If you prefer it to be elsewhere provide the full path in the ini file.
 
+The Google code needs some new imports which can be installed with
+```
+sudo pip install httplib2
+sudo pip install pyyaml
+sudo pip install python-dateutil --upgrade
+sudo pip install pytz --upgrade
+sudo pip install --upgrade google-api-python-client
+sudo pip install --upgrade oauth2client
+``` 
+
 The log - when succesfully - will look like this: (values are faked)<br>
 ```
 Wed, 23 Oct 2019 21:58:03 INFO     execute Starting plugin: BS440google
