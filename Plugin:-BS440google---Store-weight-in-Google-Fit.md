@@ -53,5 +53,13 @@ Wed, 23 Oct 2019 21:58:05 INFO     execute Finished plugin: BS440google
 ```
 The warning should do no harm as from https://github.com/googleapis/google-api-python-client/issues/299. Tried the cache_discovery=False without success.
 
+When debugging temporarely remove the try: except: block around
+```
+self.googleClient = self.GetGoogleClient(googleauthfile)
+self.AddGoogle(self.googleClient, weightdata[0]['weight'], WEIGHTD, googleauthfile)
+self.AddGoogle(self.googleClient, bodydata[0]['fat'], FATD, googleauthfile)
+```
+otherwise the process will die silently without usefull error messages...
+
 It sometimes takes a while for the new weight to show in the Google Fit app, not sure how to force the app to read the updated data.
 
